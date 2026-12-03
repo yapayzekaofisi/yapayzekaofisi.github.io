@@ -79,6 +79,13 @@
   details[open] summary::after { content: "–"; }
   details p { color: var(--soluk); margin: 0 0 16px; }
 
+  .projeler { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .proje { display: flex; flex-direction: column; gap: 8px; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--r); padding: 24px; color: var(--metin); text-decoration: none; transition: border-color .15s ease, background .15s ease; }
+  .proje:hover { border-color: var(--altin-koyu); background: var(--yuzey-2); }
+  .proje b { font-size: 19px; }
+  .proje span { color: var(--soluk); font-size: 15.5px; }
+  .proje em { margin-top: auto; padding-top: 8px; color: var(--altin); font-style: normal; font-weight: 700; font-size: 15px; }
+  @media (max-width: 760px) { .projeler { grid-template-columns: 1fr; } }
   footer { border-top: 1px solid var(--cizgi); padding: 34px 0 46px; color: var(--soluk); font-size: 15px; }
   footer .satir { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
   footer .satir a { color: var(--metin); text-decoration: none; }
@@ -100,7 +107,7 @@
   <header>
     <img src="gorseller/logo.svg" alt="" width="40" height="40">
     <b>Yapay Zeka Ofisi</b>
-    <nav><a href="#video">Video</a><a href="#kurulum">Kurulum</a><a href="#guvenlik">Güvenlik</a><a href="#sss">SSS</a></nav>
+    <nav><a href="#video">Video</a><a href="#kurulum">Kurulum</a><a href="#projeler">Projeler</a><a href="#guvenlik">Güvenlik</a><a href="#sss">SSS</a></nav>
   </header>
 
   <main>
@@ -162,6 +169,23 @@ Soruları bana tek tek sor; ofisimi benim cevaplarıma göre kur.</pre>
       </div>
     </section>
 
+    <section id="projeler">
+      <h2>Diğer ücretsiz projeler</h2>
+      <p class="alt-baslik">Kendi işimde kullandığım araçların sade hallerini de açık paylaşıyorum. Hepsinde Claude Code'a yapıştıracağın kurulum talimatı var.</p>
+      <div class="projeler">
+        <a class="proje" href="https://github.com/yapayzekaofisi/telegram-senaryo-botu">
+          <b>Telegram Senaryo Botu</b>
+          <span>Telegram'dan konu yaz; yapay zekâ YouTube Shorts senaryosunu yazsın, seslendirmeli dikey videoyu hazırlasın, istersen YouTube'a yüklesin.</span>
+          <em>GitHub'da aç →</em>
+        </a>
+        <a class="proje" href="https://github.com/yapayzekaofisi/yorumdan-dm-botu">
+          <b>Yorumdan DM Botu</b>
+          <span>Instagram'da "kılavuz" yazana linki otomatik DM'den gönderir. Resmi Instagram API'si, yapay zekâ kullanmaz, kendi sunucunda çalışır.</span>
+          <em>GitHub'da aç →</em>
+        </a>
+      </div>
+    </section>
+
     <section id="guvenlik">
       <h2>Son karar her zaman sende</h2>
       <p class="alt-baslik">Çalışanlara baştan net kurallar koydum. Böyle bir iş gerekirse taslağını hazırlayıp "onay gerekiyor" yazıyorlar.</p>
@@ -186,7 +210,8 @@ Soruları bana tek tek sor; ofisimi benim cevaplarıma göre kur.</pre>
     <div class="satir">
       <a href="https://www.youtube.com/@yapayzekaofisi">YouTube</a>
       <a href="https://www.instagram.com/yapay_zekaofisi">Instagram</a>
-      <a href="https://github.com/yapayzekaofisi/kendi-ofisini-kur">GitHub</a>
+      <a href="https://github.com/yapayzekaofisi">GitHub</a>
+      <a href="gizlilik.html">Gizlilik</a>
       <span>Mobilya işlerim: <a href="https://www.instagram.com/kocdeco">Koç Deco</a></span>
     </div>
     <small>Bu proje Anthropic, OpenAI ya da Google ile bağlantılı değildir. Kılavuz MIT lisanslıdır.</small>
