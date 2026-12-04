@@ -81,6 +81,7 @@
 
   .projeler { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .proje { display: flex; flex-direction: column; gap: 8px; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--r); padding: 24px; color: var(--metin); text-decoration: none; transition: border-color .15s ease, background .15s ease; }
+  .proje.genis { grid-column: 1 / -1; }
   .proje:hover { border-color: var(--altin-koyu); background: var(--yuzey-2); }
   .proje b { font-size: 19px; }
   .proje span { color: var(--soluk); font-size: 15.5px; }
@@ -173,6 +174,11 @@ Soruları bana tek tek sor; ofisimi benim cevaplarıma göre kur.</pre>
       <h2>Diğer ücretsiz projeler</h2>
       <p class="alt-baslik">Kendi işimde kullandığım araçların sade hallerini de açık paylaşıyorum. Hepsinde Claude Code'a yapıştıracağın kurulum talimatı var.</p>
       <div class="projeler">
+        <a class="proje genis" href="https://github.com/yapayzekaofisi/yapay-zeka-video-kurgu">
+          <b>Yapay Zekâ ile Video Kurgusu</b>
+          <span>Konunu söyle; Claude senaryoyu yazsın, sen sesi ücretsiz Enzo sesine okut, gerisini o yapsın: kelime kelime altyazı, söylendiği anda yanan neon yazı, sahneler ve hazır video. Dikey Reels / Shorts ya da yatay YouTube videosu.</span>
+          <em>GitHub'da aç →</em>
+        </a>
         <a class="proje" href="https://github.com/yapayzekaofisi/telegram-senaryo-botu">
           <b>Telegram Senaryo Botu</b>
           <span>Telegram'dan konu yaz; yapay zekâ YouTube Shorts senaryosunu yazsın, seslendirmeli dikey videoyu hazırlasın, istersen YouTube'a yüklesin.</span>
@@ -185,6 +191,7 @@ Soruları bana tek tek sor; ofisimi benim cevaplarıma göre kur.</pre>
         </a>
       </div>
       <p class="alt-baslik">Telegram Senaryo Botu'nun adım adım kurulum videosu: <a href="https://youtu.be/c1R5docL6u0">youtu.be/c1R5docL6u0</a></p>
+      <p class="alt-baslik">Video kurgu sisteminin nasıl çalıştığını anlattığım video: <a href="https://youtu.be/pUjFRsCIyLs">youtu.be/pUjFRsCIyLs</a></p>
     </section>
 
     <section id="guvenlik">
